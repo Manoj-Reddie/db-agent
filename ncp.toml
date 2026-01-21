@@ -9,4 +9,4 @@ entry_point = "agents.main_agent:agent"
 
 [platform]
 url = "https://10.4.5.10:9001"
-api_key = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdXBlcmFkbWluIiwic2RrIjp0cnVlLCJleHAiOjE3NzE1Nzg0MDR9._r8y3dWXYGO9sw2VUfG7YjcnyaASGDKXa35KkS7Jj3c"
+api_key = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdXBlcmFkbWluIiwic2RrIjp0cnVlLCJleHAiOjE3NzE1ODU2MTh9.mv0yu3jLxjxDflnlVz06dtRwKXR0KL2b8hLZ7HtKYVc"
